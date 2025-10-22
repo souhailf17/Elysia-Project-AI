@@ -31,7 +31,7 @@ Elysia-Project-AI/
 ------------------------------------------------------------
 
 1️⃣ Cloner le projet :
-git clone https://github.com/username/Elysia-Project-AI.git
+git clone https://github.com/souhailf17/Elysia-Project-AI.git
 cd Elysia-Project-AI
 
 2️⃣ Créer un environnement virtuel :
@@ -143,3 +143,4 @@ Année : 2025
 ------------------------------------------------------------
 - Interface web en Streamlit pour recherche interactive
 - Résumés automatiques des lois via LLM
+
